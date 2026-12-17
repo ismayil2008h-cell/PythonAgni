@@ -1,0 +1,82 @@
+{
+    "flights_count": {
+        "SkyForge Airlines": 9,
+        "NovaWing": 7,
+        "BlueOrbit Airways": 9,
+        "IronClad Air": 20,
+        "LumenJet": 15,
+        "CrestLine Aviation": 13,
+        "Zephyr Pacific": 18,
+        "Aurora Skies": 32,
+        "FalconBridge Air": 31,
+        "NorthPulse Airlines": 26,
+        "SilverArc Airways": 21,
+        "Vantage Air": 13,
+        "CloudHaven Airlines": 14,
+        "TitanWing": 19,
+        "EmberJet": 15,
+        "Stratos Link": 2,
+        "HarborLine Air": 12,
+        "Meridian Flight Co.": 13,
+        "ApexSky Airlines": 10,
+        "CrystalRoute Airways": 1
+    },
+    "average_delay": {
+        "SkyForge Airlines": 37.56,
+        "NovaWing": 64.43,
+        "BlueOrbit Airways": 62.78,
+        "IronClad Air": 59.45,
+        "LumenJet": 51.13,
+        "CrestLine Aviation": 54.46,
+        "Zephyr Pacific": 56.22,
+        "Aurora Skies": 70.47,
+        "FalconBridge Air": 55.77,
+        "NorthPulse Airlines": 55.81,
+        "SilverArc Airways": 68.0,
+        "Vantage Air": 60.92,
+        "CloudHaven Airlines": 65.5,
+        "TitanWing": 65.42,
+        "EmberJet": 54.07,
+        "Stratos Link": 15.0,
+        "HarborLine Air": 59.58,
+        "Meridian Flight Co.": 49.38,
+        "ApexSky Airlines": 66.0,
+        "CrystalRoute Airways": 92.0
+    },
+    "best_route": {
+        "route": "Zurich => Mumbai",
+        "passengers": 268
+    },
+    "max_delay_flights": [
+        {
+            "flight_uuid": "b90692f7-56fe-4668-9e62-3eaaee5c8410",
+            "flight_number": 25,
+            "airline": "SilverArc Airways",
+            "origin": "Rome",
+            "destination": "Addis Ababa",
+            "departure_date": "21.02.2026",
+            "delay_minutes": 120,
+            "passengers": 53
+        },
+        {
+            "flight_uuid": "f1de969d-e4a7-48c2-9e27-2f3389a620bb",
+            "flight_number": 17,
+            "airline": "Aurora Skies",
+            "origin": "Budapest",
+            "destination": "Auckland",
+            "departure_date": "17.08.2026",
+            "delay_minutes": 120,
+            "passengers": 98
+        },
+        {
+            "flight_uuid": "50e5fc7a-e694-43f9-af9d-b63a798bd3e6",
+            "flight_number": 8,
+            "airline": "IronClad Air",
+            "origin": "Lisbon",
+            "destination": "Johannesburg",
+            "departure_date": "14.07.2026",
+            "delay_minutes": 120,
+            "passengers": 81
+        }
+    ]
+}
